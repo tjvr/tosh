@@ -31,6 +31,7 @@ Development
 
 Clone this repository, and run a test HTTP server:
 
+    $ git clone --recursive <repository URL>
     $ python3 -m http.server 8888
 
 Browse to <http://localhost:8888/> to try out your copy of tosh. You can edit the code and refresh to see your changes.
